@@ -1,0 +1,625 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fff9f6;
+    color: #49352f;
+}
+
+/* FAIXA SUPERIOR */
+
+.top-bar {
+    background: #d99da5;
+    color: #fffaf8;
+    text-align: center;
+    padding: 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+
+/* CABEÇALHO */
+
+.header {
+    min-height: 88px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffdfb;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 15px rgba(80, 50, 40, 0.04);
+}
+
+.logo {
+    text-decoration: none;
+    color: #49352f;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #cf8793;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #624c45;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #cf8793;
+}
+
+/* CAPA */
+
+.hero {
+    min-height: 650px;
+    padding: 65px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    background:
+        radial-gradient(circle at 80% 45%, #f8d8d7 0, transparent 35%),
+        #f9e9e7;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 510px;
+    flex: 1;
+}
+
+.eyebrow {
+    color: #b87983;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 66px);
+    line-height: 1.12;
+    font-weight: 500;
+    margin: 24px 0;
+    color: #503a34;
+}
+
+.hero-content h1 span {
+    color: #cf8793;
+    font-style: italic;
+}
+
+.hero-content p {
+    color: #806b63;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 460px;
+    margin-bottom: 34px;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    background: #bd7e88;
+    color: white;
+    text-decoration: none;
+    padding: 17px 25px;
+    border-radius: 40px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #9f626d;
+    transform: translateY(-3px);
+}
+
+.hero-button span {
+    font-size: 19px;
+}
+
+/* BOLO DA CAPA */
+
+.cake-container {
+    width: min(48%, 560px);
+    min-height: 500px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.cake-decoration {
+    position: absolute;
+    width: 390px;
+    height: 390px;
+    border-radius: 50%;
+    background: rgba(242, 211, 208, 0.55);
+}
+
+.hero-cake {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 540px;
+    object-fit: contain;
+    filter: drop-shadow(0 18px 20px rgba(91, 57, 48, 0.12));
+    animation: cake-appear 1s ease both;
+}
+
+.cake-note {
+    position: absolute;
+    z-index: 2;
+    bottom: 5px;
+    right: 0;
+    background: #fffdfb;
+    padding: 14px 20px;
+    border-radius: 30px;
+    color: #a96e78;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+@keyframes cake-appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SEÇÕES */
+
+.cakes-section,
+.tips-section {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 4vw, 48px);
+    color: #503a34;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #806b63;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* CARTÕES DOS BOLOS */
+
+.cakes-section {
+    background: #fffdfb;
+}
+
+.cakes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.cake-card {
+    display: block;
+    width: 100%;
+    text-align: left;
+    font-family: inherit;
+    background: #fff9f6;
+    border: 1px solid #f0e4df;
+    border-radius: 13px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+    color: inherit;
+}
+
+.cake-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 30px rgba(94, 61, 51, 0.10);
+}
+
+
+
+.cake-card:hover img {
+    transform: scale(1.02);
+}
+
+}
+
+.cake-card:hover img {
+    transform: none;
+}
+
+
+.cake-card:hover img {
+    transform: scale(1.04);
+}
+
+.cake-card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+}
+
+.cake-card-content strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 600;
+    color: #62453c;
+    margin-bottom: 8px;
+}
+
+.cake-card-content small {
+    color: #89756d;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.card-link {
+    color: #b87983;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* RECEITAS */
+
+.recipe-area {
+    max-width: 1050px;
+    margin: 65px auto 0;
+    padding: 40px;
+    background: #f9e9e7;
+    border-radius: 15px;
+    animation: recipe-appear 0.4s ease;
+}
+
+.recipe-area[hidden] {
+    display: none;
+}
+
+@keyframes recipe-appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.recipe-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.recipe-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #62453c;
+    margin-top: 10px;
+}
+
+.close-recipe {
+    border: none;
+    background: #fffaf8;
+    color: #a66f68;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 29px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-recipe:hover {
+    background: #d99da5;
+    color: white;
+}
+
+.recipe-content {
+    display: grid;
+    grid-template-columns: 0.85fr 1.5fr;
+    gap: 50px;
+}
+
+.recipe-column h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #a66f68;
+    margin-bottom: 20px;
+}
+
+.recipe-column ul,
+.recipe-column ol {
+    padding-left: 22px;
+    color: #66544c;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.recipe-column li {
+    margin-bottom: 10px;
+}
+
+/* TÉCNICAS E DICAS */
+
+.tips-section {
+    background: #f9e9e7;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.tip-card {
+    background: #fffdfb;
+    border: 1px solid #f0e2dd;
+    border-radius: 12px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(94, 61, 51, 0.08);
+}
+
+.tip-number {
+    color: #cf8793;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.tip-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #62453c;
+    font-size: 22px;
+    margin-bottom: 13px;
+}
+
+.tip-card p {
+    color: #806b63;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* RODAPÉ */
+
+.footer {
+    background: #d99da5;
+    color: #fffaf8;
+    text-align: center;
+    padding: 25px;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+/* TABLETS */
+
+@media (max-width: 950px) {
+
+    .header {
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        gap: 22px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 55px 6%;
+        gap: 15px;
+    }
+
+    .cake-container {
+        width: 45%;
+    }
+
+    .cake-decoration {
+        width: 280px;
+        height: 280px;
+    }
+
+    .cakes-grid,
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 700px) {
+
+    .header {
+        padding: 18px 15px;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 55px 7% 35px;
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-content {
+        max-width: 500px;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .cake-container {
+        width: 100%;
+        min-height: auto;
+        max-width: 430px;
+    }
+
+    .hero-cake {
+        width: 100%;
+        max-height: 420px;
+    }
+
+    .cake-decoration {
+        width: 270px;
+        height: 270px;
+    }
+
+    .cake-note {
+        right: 0;
+        bottom: 0;
+    }
+
+    .cakes-section,
+    .tips-section {
+        padding: 75px 6%;
+    }
+
+    .cakes-grid,
+    .tips-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .cake-card img {
+        height: 240px;
+    }
+
+    .recipe-area {
+        padding: 25px 20px;
+        margin-top: 40px;
+    }
+
+    .recipe-header h2 {
+        font-size: 29px;
+    }
+
+    .recipe-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+/* AJUSTE DEFINITIVO DAS IMAGENS DOS BOLOS */
+
+.cakes-grid .cake-card img {
+    display: block;
+    width: 100%;
+    height: 230px !important;
+    max-height: 230px;
+    object-fit: contain !important;
+    object-position: center;
+    background-color: #fff9f6;
+    transition: none;
+}
+
+.cakes-grid .cake-card:hover img {
+    transform: none;
+}
+
+@media (max-width: 700px) {
+    .cakes-grid .cake-card img {
+        height: 220px !important;
+        max-height: 220px;
+    }
+}
+
+/* IMAGENS DOS BOLOS */
+
+.cakes-grid .cake-card img {
+    width: 100%;
+    height: 230px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: 0.3s;
+}
+
+.cakes-grid .cake-card:hover img {
+    transform: scale(1.02);
+}

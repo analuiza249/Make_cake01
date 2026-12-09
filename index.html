@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAKE CAKE | O mundo da confeitaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="top-bar">MAKE CAKE</div>
+
+    <header class="header">
+        <a href="#inicio" class="logo">
+            MAKE<span>CAKE</span>
+        </a>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#bolos">Bolos tradicionais</a>
+            <a href="#tecnicas">Técnicas e dicas</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+                <span class="eyebrow">
+                    DESCUBRA A ARTE DA CONFEITARIA
+                </span>
+
+                <h1>
+                    O encanto da confeitaria começa <span>aqui.</span>
+                </h1>
+
+                <p>
+                    Descubra receitas tradicionais, aprenda técnicas
+                    profissionais e explore o maravilhoso universo dos bolos.
+                    Um espaço criado para quem deseja conhecer, aprender
+                    e aperfeiçoar a arte da confeitaria.
+                </p>
+
+                <a href="#bolos" class="hero-button">
+                    EXPLORAR O SITE <span>→</span>
+                </a>
+            </div>
+
+            <div class="cake-container">
+                <div class="cake-decoration"></div>
+
+                <img
+                    src="bolo.png"
+                    alt="Bolo decorado com chantilly e cereja"
+                    class="hero-cake"
+                >
+
+                <span class="cake-note">FEITO COM CARINHO</span>
+            </div>
+
+        </section>
+
+        <section class="cakes-section" id="bolos">
+
+            <div class="section-heading">
+                <span class="eyebrow">UM CLÁSSICO NUNCA SAI DE MODA</span>
+
+                <h2>Bolos tradicionais</h2>
+
+                <p>
+                    Conheça alguns dos sabores mais queridos e descubra
+                    como preparar cada um deles.
+                </p>
+            </div>
+
+            <div class="cakes-grid">
+
+                <button class="cake-card" data-recipe="cenoura">
+                    <img src="bolo-cenoura.jpg" alt="Bolo de cenoura com chocolate">
+
+                    <span class="cake-card-content">
+                        <strong>Bolo de cenoura</strong>
+                        <small>Um clássico fofinho com chocolate.</small>
+                        <span class="card-link">VER RECEITA →</span>
+                    </span>
+                </button>
+
+                <button class="cake-card" data-recipe="chocolate">
+                    <img src="bolo-chocolate.jpg" alt="Bolo de chocolate">
+
+                    <span class="cake-card-content">
+                        <strong>Bolo de chocolate</strong>
+                        <small>Perfeito para quem ama chocolate.</small>
+                        <span class="card-link">VER RECEITA →</span>
+                    </span>
+                </button>
+
+                <button class="cake-card" data-recipe="coco">
+                    <img src="bolo-coco.jpg" alt="Bolo de coco">
+
+                    <span class="cake-card-content">
+                        <strong>Bolo de coco</strong>
+                        <small>Leve, macio e cheio de sabor.</small>
+                        <span class="card-link">VER RECEITA →</span>
+                    </span>
+                </button>
+
+                <button class="cake-card" data-recipe="churros">
+                    <img src="bolo-churros.jpg" alt="Bolo de churros">
+
+                    <span class="cake-card-content">
+                        <strong>Bolo de churros</strong>
+                        <small>Com canela e doce de leite.</small>
+                        <span class="card-link">VER RECEITA →</span>
+                    </span>
+                </button>
+
+                <button class="cake-card" data-recipe="fuba">
+                    <img src="bolo-fuba.jpg" alt="Bolo de fubá">
+
+                    <span class="cake-card-content">
+                        <strong>Bolo de fubá</strong>
+                        <small>Uma delícia com gostinho de casa.</small>
+                        <span class="card-link">VER RECEITA →</span>
+                    </span>
+                </button>
+
+                <button class="cake-card" data-recipe="milho">
+                    <img src="bolo.de.milho.jpg" alt="Bolo de milho">
+
+                    <span class="cake-card-content">
+                        <strong>Bolo de milho</strong>
+                        <small>Um bolo macio com sabor de milho.</small>
+                        <span class="card-link">VER RECEITA →</span>
+                    </span>
+                </button>
+
+            </div>
+
+            <div class="recipe-area" id="recipe-area" hidden>
+
+                <div class="recipe-header">
+                    <div>
+                        <span class="eyebrow">VAMOS COLOCAR A MÃO NA MASSA</span>
+                        <h2 id="recipe-title"></h2>
+                    </div>
+
+                    <button
+                        class="close-recipe"
+                        id="close-recipe"
+                        aria-label="Fechar receita">
+                        ×
+                    </button>
+                </div>
+
+                <div class="recipe-content">
+
+                    <div class="recipe-column">
+                        <h3>Ingredientes</h3>
+                        <ul id="recipe-ingredients"></ul>
+                    </div>
+
+                    <div class="recipe-column">
+                        <h3>Modo de preparo</h3>
+                        <ol id="recipe-preparation"></ol>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <section class="tips-section" id="tecnicas">
+
+            <div class="section-heading">
+                <span class="eyebrow">APRENDA E APERFEIÇOE</span>
+
+                <h2>Técnicas e dicas</h2>
+
+                <p>
+                    Pequenos cuidados que fazem toda a diferença
+                    no resultado das suas receitas.
+                </p>
+            </div>
+
+            <div class="tips-grid">
+
+                <article class="tip-card">
+                    <div class="tip-number">01</div>
+                    <h3>Como preparar a massa</h3>
+                    <p>
+                        Misture os ingredientes na ordem indicada pela receita.
+                        Evite bater demais depois de acrescentar a farinha,
+                        para ajudar a manter a massa leve e macia.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <div class="tip-number">02</div>
+                    <h3>O segredo do fermento</h3>
+                    <p>
+                        Confira a validade do fermento e acrescente-o
+                        geralmente no final do preparo. Misture delicadamente
+                        para distribuir por toda a massa.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <div class="tip-number">03</div>
+                    <h3>Como untar a forma</h3>
+                    <p>
+                        Passe manteiga ou margarina por toda a parte interna
+                        da forma e polvilhe farinha, retirando o excesso
+                        antes de colocar a massa.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <div class="tip-number">04</div>
+                    <h3>Temperatura do forno</h3>
+                    <p>
+                        Preaqueça o forno conforme a receita. Evite abrir
+                        a porta nos primeiros minutos, pois a mudança
+                        de temperatura pode prejudicar o crescimento.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <div class="tip-number">05</div>
+                    <h3>Como saber se está assado</h3>
+                    <p>
+                        Espete um palito no centro do bolo. Se ele sair
+                        limpo ou com poucas migalhas secas, o bolo
+                        provavelmente está pronto.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <div class="tip-number">06</div>
+                    <h3>Hora de desenformar</h3>
+                    <p>
+                        Depois de retirar o bolo do forno, aguarde alguns
+                        minutos para esfriar antes de desenformar.
+                        Isso ajuda a evitar que ele quebre.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        MAKE CAKE
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
